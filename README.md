@@ -108,8 +108,8 @@ In the case of both players ending on the same segment, there are a few tiebreak
 | <p align="center">AitchKay</p> | <p align="center"> 8 </p> | <p align="center">[Twitch](https://www.twitch.tv/aitchkay720)</p> |
 | <p align="center">Yukisaka</p> | <p align="center"> 9 </p> | <p align="center">[Twitch](https://www.twitch.tv/yukisaka0)</p> |
 | <p align="center">AmazingSpam</p> | <p align="center"> 10 </p> | <p align="center">[Twitch](https://www.twitch.tv/amazingspam)</p> |
-| <p align="center">Community Vote (1st place)</p> | <p align="center"> 11 </p> | <p align="center">[Twitch]</p> |
-| <p align="center">Community Vote (2nd place)</p> | <p align="center"> 12 </p> | <p align="center">[Twitch]</p> |
+| <p align="center">BonusDay</p> | <p align="center"> 11 </p> | <p align="center">[Twitch](https://www.twitch.tv/bonusday)</p> |
+| <p align="center">UnrealPapa</p> | <p align="center"> 12 </p> | <p align="center">[Twitch](https://www.twitch.tv/unrealpapa)</p> |
 
 ---
 
@@ -122,7 +122,7 @@ In the case of both players ending on the same segment, there are a few tiebreak
 | Reilnur | | Porofessor |
 | Aitchkay | | iAmSlammer |
 | Yukisaka | | AmazingSpam |
-| Community Vote | | Community Vote |
+| BonusDay | | UnrealPapa |
 
 ---
 
